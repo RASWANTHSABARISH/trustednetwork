@@ -1,6 +1,6 @@
 import React from 'react';
 
-const About: React.FC = () => {
+const About = () => {
   const shareItems = [
     { label: 'Business Requirements', delay: 'anim-d1' },
     { label: 'Recommendations', delay: 'anim-d2' },

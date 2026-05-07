@@ -1,7 +1,7 @@
 import React from 'react';
 import Image from 'next/image';
 
-const Download: React.FC = () => {
+const Download = () => {
   return (
     <section id="download">
       <div className="download-wrap">

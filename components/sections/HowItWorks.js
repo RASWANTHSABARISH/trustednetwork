@@ -1,6 +1,6 @@
 import React from 'react';
 
-const HowItWorks: React.FC = () => {
+const HowItWorks = () => {
   const steps = [
     { num: '01', title: 'Register Your Account', text: 'Download the TN mobile app and sign up with your mobile number and email via fast OTP verification.', arrow: true, delay: 'anim-d1' },
     { num: '02', title: 'Verify Your Business', text: 'Complete GST verification to activate your business profile and unlock full platform access.', arrow: true, delay: 'anim-d2' },

@@ -1,6 +1,6 @@
 import React from 'react';
 
-const Benefits: React.FC = () => {
+const Benefits = () => {
   const benefits = [
     {
       icon: '🔐',

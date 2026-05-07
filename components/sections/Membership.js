@@ -1,6 +1,6 @@
 import React from 'react';
 
-const Membership: React.FC = () => {
+const Membership = () => {
   const plans = [
     {
       tier: 'Startup Plan',

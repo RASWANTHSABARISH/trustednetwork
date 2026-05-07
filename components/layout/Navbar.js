@@ -2,12 +2,7 @@
 
 import React from 'react';
 
-interface NavbarProps {
-  scrolled: boolean;
-  activeSection: string;
-}
-
-const Navbar: React.FC<NavbarProps> = ({ scrolled, activeSection }) => {
+const Navbar = ({ scrolled, activeSection }) => {
   const navLinks = [
     { name: 'About', href: '#about' },
     { name: 'Benefits', href: '#benefits' },

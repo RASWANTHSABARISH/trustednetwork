@@ -1,6 +1,6 @@
 import React from 'react';
 
-const TrustStrip: React.FC = () => {
+const TrustStrip = () => {
   const trustItems = [
     { icon: '🔐', text: '100% GST-Verified', sub: 'Members Only' },
     { icon: '🚫', text: 'Zero Spam', sub: '& Fake Profiles' },
